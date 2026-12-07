@@ -20,5 +20,14 @@ here we tested the code on the fortune fonction ( who doesnt take any argument )
 
 we can see here that our exit command works as intented
 
+## Question 4
+
+![image](screen/q4.png)
+
+Here we tested the code with several different case to ensure its functioning
+
+
+
+
 
 
