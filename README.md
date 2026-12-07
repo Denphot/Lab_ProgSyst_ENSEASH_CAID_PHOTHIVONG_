@@ -14,4 +14,11 @@ here we can see in the terminal that our display have the intented behavior
 
 here we tested the code on the fortune fonction ( who doesnt take any argument )
 
+## Question 2
+
+![image](screen/q3.png)
+
+we can see here that our exit command works as intented
+
+
 
